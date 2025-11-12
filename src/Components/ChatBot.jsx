@@ -11,7 +11,7 @@ function ChatBot({ user }) {
       alert("Please enter a query");
       return;
     }
-    
+
     try {
       const res = await axios.post(
         "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent",
@@ -43,7 +43,7 @@ function ChatBot({ user }) {
     } catch (error) {
       alert("Error fetching answer");
     }
-  };
+  };  
 
   return (
     <div>
