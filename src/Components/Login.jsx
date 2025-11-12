@@ -12,7 +12,7 @@ function Login({ onLogin }) {
     } else {
       alert("Please fill all fields");
     }
-  }
+  }  
 
   return (
     <div>
